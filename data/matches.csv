@@ -21733,6 +21733,8 @@ understat:31681,2026-11-29 19:45:00,2026,Serie A,Como,Juventus,,,,,,,,,,,,
 understat:32044,2026-11-29 19:45:00,2026,Ligue 1,Lyon,Monaco,,,,,,,,,,,,
 fd:SP2:20261129:Almeria:Sp_Gijon,2026-11-29 20:00:00,2026,La liga 2,Almeria,Sp Gijon,1.0,0.0,,,,,,,9.0,8.0,3.0,3.0
 understat:31684,2026-11-30 17:30:00,2026,Serie A,Lecce,Atalanta,,,,,,,,,,,,
+fd:SP2:20261130:Real_Oviedo:Celta_B,2026-11-30 19:30:00,2026,La liga 2,Real Oviedo,Celta B,2.0,2.0,,,,,,,9.0,19.0,5.0,10.0
+fd:I2:20261130:Catanzaro:Avellino,2026-11-30 19:30:00,2026,Serie B,Catanzaro,Avellino,2.0,1.0,,,,,,,7.0,18.0,3.0,6.0
 understat:31682,2026-11-30 19:45:00,2026,Serie A,Cagliari,AC Milan,,,,,,,,,,,,
 understat:31300,2026-12-02 20:00:00,2026,EPL,Bournemouth,Brighton,,,,,,,,,,,,
 understat:31301,2026-12-02 20:00:00,2026,EPL,Aston Villa,Everton,,,,,,,,,,,,
