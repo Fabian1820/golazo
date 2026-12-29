@@ -22050,6 +22050,8 @@ fd:SP2:20261220:Andorra:Cadiz,2026-12-20 17:30:00,2026,La liga 2,Andorra,Cadiz,1
 fd:SP2:20261220:Sp_Gijon:Leganes,2026-12-20 17:30:00,2026,La liga 2,Sp Gijon,Leganes,3.0,0.0,,,,,,,4.0,14.0,3.0,4.0
 fd:SP2:20261220:Castellon:Granada,2026-12-20 20:00:00,2026,La liga 2,Castellon,Granada,1.0,0.0,,,,,,,14.0,12.0,1.0,7.0
 fd:SP2:20261221:Celta_B:Eldense,2026-12-21 19:30:00,2026,La liga 2,Celta B,Eldense,1.0,3.0,,,,,,,12.0,15.0,2.0,4.0
+fd:E1:20261226:Bolton:Burnley,2026-12-26 12:30:00,2026,Championship,Bolton,Burnley,2.0,1.0,,,,,,,22.0,8.0,8.0,2.0
+fd:E1:20261226:Sheffield_United:Middlesbrough,2026-12-26 12:30:00,2026,Championship,Sheffield United,Middlesbrough,1.0,0.0,,,,,,,7.0,10.0,3.0,0.0
 understat:31340,2026-12-26 15:00:00,2026,EPL,Aston Villa,Leeds,,,,,,,,,,,,
 understat:31341,2026-12-26 15:00:00,2026,EPL,Coventry,Chelsea,,,,,,,,,,,,
 understat:31342,2026-12-26 15:00:00,2026,EPL,Crystal Palace,Arsenal,,,,,,,,,,,,
@@ -22060,6 +22062,26 @@ understat:31346,2026-12-26 15:00:00,2026,EPL,Manchester United,Nottingham Forest
 understat:31347,2026-12-26 15:00:00,2026,EPL,Newcastle United,Manchester City,,,,,,,,,,,,
 understat:31348,2026-12-26 15:00:00,2026,EPL,Tottenham,Bournemouth,,,,,,,,,,,,
 understat:31349,2026-12-26 15:00:00,2026,EPL,Hull,Liverpool,,,,,,,,,,,,
+fd:E1:20261226:Blackburn:Birmingham,2026-12-26 15:00:00,2026,Championship,Blackburn,Birmingham,0.0,2.0,,,,,,,19.0,13.0,5.0,6.0
+fd:E1:20261226:Cardiff:Millwall,2026-12-26 15:00:00,2026,Championship,Cardiff,Millwall,0.0,1.0,,,,,,,16.0,11.0,6.0,6.0
+fd:E1:20261226:Charlton:Southampton,2026-12-26 15:00:00,2026,Championship,Charlton,Southampton,2.0,1.0,,,,,,,14.0,21.0,7.0,7.0
+fd:E1:20261226:Lincoln:West_Bromwich_Albion,2026-12-26 15:00:00,2026,Championship,Lincoln,West Bromwich Albion,0.0,0.0,,,,,,,11.0,13.0,1.0,3.0
+fd:E1:20261226:Portsmouth:Watford,2026-12-26 15:00:00,2026,Championship,Portsmouth,Watford,4.0,4.0,,,,,,,12.0,15.0,6.0,6.0
+fd:E1:20261226:Preston:Derby,2026-12-26 15:00:00,2026,Championship,Preston,Derby,1.0,1.0,,,,,,,24.0,14.0,3.0,6.0
+fd:E1:20261226:QPR:Bristol_City,2026-12-26 15:00:00,2026,Championship,QPR,Bristol City,1.0,1.0,,,,,,,14.0,21.0,3.0,7.0
+fd:E1:20261226:Stoke:Wrexham,2026-12-26 15:00:00,2026,Championship,Stoke,Wrexham,1.0,2.0,,,,,,,21.0,10.0,6.0,4.0
+fd:E1:20261226:West_Ham:Norwich,2026-12-26 15:00:00,2026,Championship,West Ham,Norwich,1.0,1.0,,,,,,,23.0,12.0,5.0,1.0
+fd:E1:20261226:Wolverhampton_Wanderers:Swansea,2026-12-26 15:00:00,2026,Championship,Wolverhampton Wanderers,Swansea,2.0,2.0,,,,,,,13.0,12.0,4.0,4.0
+fd:I2:20261226:Avellino:Juve_Stabia,2026-12-26 16:15:00,2026,Serie B,Avellino,Juve Stabia,6.0,0.0,,,,,,,17.0,18.0,10.0,4.0
+fd:I2:20261227:Modena:Palermo,2026-12-27 11:30:00,2026,Serie B,Modena,Palermo,1.0,1.0,,,,,,,19.0,10.0,5.0,2.0
+fd:I2:20261227:Arezzo:Vicenza,2026-12-27 14:00:00,2026,Serie B,Arezzo,Vicenza,1.0,1.0,,,,,,,16.0,18.0,6.0,5.0
+fd:I2:20261227:Catanzaro:Empoli,2026-12-27 14:00:00,2026,Serie B,Catanzaro,Empoli,0.0,0.0,,,,,,,25.0,17.0,4.0,4.0
+fd:I2:20261227:Cremonese:Ascoli,2026-12-27 14:00:00,2026,Serie B,Cremonese,Ascoli,1.0,1.0,,,,,,,18.0,11.0,2.0,2.0
+fd:I2:20261227:Mantova:Padova,2026-12-27 14:00:00,2026,Serie B,Mantova,Padova,1.0,0.0,,,,,,,13.0,7.0,4.0,2.0
+fd:I2:20261227:Sudtirol:Carrarese,2026-12-27 14:00:00,2026,Serie B,Sudtirol,Carrarese,0.0,3.0,,,,,,,15.0,17.0,1.0,5.0
+fd:I2:20261227:Virtus_Entella:Benevento,2026-12-27 14:00:00,2026,Serie B,Virtus Entella,Benevento,1.0,0.0,,,,,,,10.0,11.0,3.0,3.0
+fd:I2:20261227:Cesena:Pisa,2026-12-27 16:15:00,2026,Serie B,Cesena,Pisa,2.0,0.0,,,,,,,11.0,16.0,7.0,4.0
+fd:I2:20261227:Sampdoria:Verona,2026-12-27 18:30:00,2026,Serie B,Sampdoria,Verona,2.0,3.0,,,,,,,17.0,20.0,5.0,8.0
 understat:31350,2026-12-30 20:00:00,2026,EPL,Aston Villa,Liverpool,,,,,,,,,,,,
 understat:31351,2026-12-30 20:00:00,2026,EPL,Coventry,Brentford,,,,,,,,,,,,
 understat:31352,2026-12-30 20:00:00,2026,EPL,Crystal Palace,Bournemouth,,,,,,,,,,,,
