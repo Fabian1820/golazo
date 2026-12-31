@@ -22082,6 +22082,18 @@ fd:I2:20261227:Sudtirol:Carrarese,2026-12-27 14:00:00,2026,Serie B,Sudtirol,Carr
 fd:I2:20261227:Virtus_Entella:Benevento,2026-12-27 14:00:00,2026,Serie B,Virtus Entella,Benevento,1.0,0.0,,,,,,,10.0,11.0,3.0,3.0
 fd:I2:20261227:Cesena:Pisa,2026-12-27 16:15:00,2026,Serie B,Cesena,Pisa,2.0,0.0,,,,,,,11.0,16.0,7.0,4.0
 fd:I2:20261227:Sampdoria:Verona,2026-12-27 18:30:00,2026,Serie B,Sampdoria,Verona,2.0,3.0,,,,,,,17.0,20.0,5.0,8.0
+fd:E1:20261229:Wrexham:Blackburn,2026-12-29 18:00:00,2026,Championship,Wrexham,Blackburn,0.0,1.0,,,,,,,15.0,5.0,4.0,1.0
+fd:E1:20261229:Bristol_City:Stoke,2026-12-29 19:45:00,2026,Championship,Bristol City,Stoke,0.0,3.0,,,,,,,12.0,13.0,0.0,7.0
+fd:E1:20261229:Burnley:Lincoln,2026-12-29 19:45:00,2026,Championship,Burnley,Lincoln,1.0,0.0,,,,,,,13.0,16.0,3.0,4.0
+fd:E1:20261229:Derby:Sheffield_United,2026-12-29 19:45:00,2026,Championship,Derby,Sheffield United,2.0,2.0,,,,,,,13.0,15.0,4.0,4.0
+fd:E1:20261229:Middlesbrough:Bolton,2026-12-29 19:45:00,2026,Championship,Middlesbrough,Bolton,3.0,2.0,,,,,,,21.0,14.0,8.0,4.0
+fd:E1:20261229:Millwall:Portsmouth,2026-12-29 19:45:00,2026,Championship,Millwall,Portsmouth,4.0,2.0,,,,,,,14.0,13.0,8.0,4.0
+fd:E1:20261229:Norwich:Charlton,2026-12-29 19:45:00,2026,Championship,Norwich,Charlton,1.0,0.0,,,,,,,22.0,8.0,3.0,3.0
+fd:E1:20261229:Swansea:QPR,2026-12-29 19:45:00,2026,Championship,Swansea,QPR,2.0,2.0,,,,,,,19.0,10.0,6.0,4.0
+fd:E1:20261229:Watford:Wolverhampton_Wanderers,2026-12-29 19:45:00,2026,Championship,Watford,Wolverhampton Wanderers,0.0,0.0,,,,,,,12.0,15.0,4.0,3.0
+fd:E1:20261229:West_Bromwich_Albion:Preston,2026-12-29 19:45:00,2026,Championship,West Bromwich Albion,Preston,0.0,6.0,,,,,,,14.0,15.0,2.0,9.0
+fd:E1:20261229:Birmingham:Cardiff,2026-12-29 20:00:00,2026,Championship,Birmingham,Cardiff,3.0,4.0,,,,,,,18.0,14.0,6.0,6.0
+fd:E1:20261229:Southampton:West_Ham,2026-12-29 20:15:00,2026,Championship,Southampton,West Ham,0.0,3.0,,,,,,,6.0,15.0,1.0,8.0
 understat:31350,2026-12-30 20:00:00,2026,EPL,Aston Villa,Liverpool,,,,,,,,,,,,
 understat:31351,2026-12-30 20:00:00,2026,EPL,Coventry,Brentford,,,,,,,,,,,,
 understat:31352,2026-12-30 20:00:00,2026,EPL,Crystal Palace,Bournemouth,,,,,,,,,,,,
